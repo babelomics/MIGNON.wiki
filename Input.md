@@ -62,7 +62,7 @@ The inputs detailed in this section are mandatory and will vary depending on the
 * **hipathia_script**: Script executed in the hiPathia task.
 * **ensemblTx_script**: Script executed in the ensembldb task. It transforms the provided GTF into a Tx2Gene file used by tximport.
 
-## Execution inputs
+## Execution parameters
 
 The following list contains the input parameters that can be used to control the number of CPUs and memory assigned to the container and the process where the task is executed. We will only list parameters that **really have an impact on the task execution**, that is, those parameters that are actually passed not only to the runtime of the WDL task, but also to the command that runs the operation.
 
